@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-GitHub Pages 地址：待部署后补充
+GitHub Pages 地址：https://cy840870028.github.io/ai-application-portfolio/
 
 ## 本地预览
 
