@@ -120,7 +120,7 @@
         <div class="section-heading">
           <p class="eyebrow">Selected Projects</p>
           <h2>代表项目</h2>
-          <p>项目排序按求职匹配度和可讲述性整理，主讲建议从 RAG 项目开始。</p>
+          <p>项目排序按求职匹配度和可展示性整理，重点展示 RAG 知识库、Agent 工作流、AI 后端工程化和 CV 应用落地能力。</p>
         </div>
 
         <div class="project-grid">
@@ -222,7 +222,7 @@
         <div class="section-heading">
           <p class="eyebrow">Project Details</p>
           <h2>项目详情</h2>
-          <p>每个项目按“定位、背景、流程、职责、难点、成果和面试追问”整理，便于 HR 快速浏览，也便于技术面试展开。</p>
+          <p>每个项目按“定位、背景、流程、职责、技术亮点、难点和成果”整理，便于 HR 和技术面试官快速浏览。</p>
         </div>
 
         <article id="project-loreguard" class="detail-section">
@@ -296,22 +296,9 @@
             </div>
             <div class="detail-block">
               <h4>可量化成果</h4>
-              <p>已完成知识库上传、检索、审核/问答和结果输出的端到端 Demo；支持本地 FastAPI 工作台、PostgreSQL/pgvector 检索链路、接口化调用和 Docker Compose 启动；具备回归测试覆盖。未写入未经重新验证的通过率或性能数字。</p>
-            </div>
-            <div class="detail-block">
-              <h4>一分钟面试讲述</h4>
-              <p>这是我最适合主讲的 RAG 项目。系统先把设定文档上传、切分、embedding 后写入 PostgreSQL/pgvector，再通过 LangGraph 编排剧情审核：解析剧情和实体、按审核维度检索相关设定、输出风险等级、引用证据和修改建议。为了弥补纯向量检索对结构化冲突不稳定的问题，我加入了轻量 Lore Graph，把明确事实写入实体关系表，用来辅助发现死亡后出场、组织关系冲突等问题。</p>
+              <p>已完成知识库上传、检索、审核/问答和结果输出的端到端 Demo；支持本地 FastAPI 工作台、PostgreSQL/pgvector 检索链路、接口化调用和 Docker Compose 启动；具备回归测试覆盖。页面指标以可验证材料为准，不展示未经确认的通过率或性能数字。</p>
             </div>
           </div>
-          <details class="qa-panel">
-            <summary>面试可能追问</summary>
-            <ol>
-              <li>为什么不用 Neo4j？当前阶段只需要轻量事实增强，PostgreSQL 表足够，重点是增强 RAG 而不是引入额外中间件。</li>
-              <li>pgvector 如何按 IP 隔离？检索和知识库管理围绕 <code>ip_slug</code> 做过滤，避免不同作品设定混用。</li>
-              <li>如何处理 LLM 幻觉？答案绑定来源，审核报告展示证据，无证据场景提示人工复核。</li>
-              <li>为什么用 LangGraph？审核流程天然多节点、多状态，拆开后更方便测试和扩展。</li>
-            </ol>
-          </details>
         </article>
 
         <article id="project-vtuber" class="detail-section">
@@ -369,7 +356,7 @@
               <ul class="check-list">
                 <li>风控先于任何工具调用，降低越权和注入风险。</li>
                 <li>规则优先路由，避免所有输入都依赖 LLM。</li>
-                <li>OBS/TTS Mock 与真实扩展边界清楚，面试演示更稳定。</li>
+                <li>OBS/TTS Mock 与真实扩展边界清楚，本地演示更稳定。</li>
                 <li>工具节点受 intent、角色和风险标志控制。</li>
               </ul>
             </div>
@@ -379,22 +366,9 @@
             </div>
             <div class="detail-block">
               <h4>可量化成果</h4>
-              <p>已完成 Mock 弹幕到 LangGraph、工具/回复和 API 输出的本地端到端 Demo；支持健康检查、配置摘要、Mock 弹幕、点歌和 OBS Mock API；支持 SQLite 本地持久化和多模块 pytest 覆盖。文档明确真实 OBS WebSocket、RAG、Langfuse 不作为当前已接入能力。</p>
-            </div>
-            <div class="detail-block">
-              <h4>一分钟面试讲述</h4>
-              <p>这个项目是一个直播间互动 Agent Demo。我把弹幕处理抽象为 LangGraph 工作流：输入标准化后先过风控节点，判断敏感内容、注入风险和越权工具指令；低风险输入进入意图路由，识别聊天、点歌、查询队列或 OBS 控制；之后由对应节点调用点歌、OBS Mock、LLM 回复和 TTS。为了稳定演示，本地可以直接用 Mock API 和 Demo 页面跑完整流程。</p>
+              <p>已完成 Mock 弹幕到 LangGraph、工具/回复和 API 输出的本地端到端 Demo；支持健康检查、配置摘要、Mock 弹幕、点歌和 OBS Mock API；支持 SQLite 本地持久化和多模块 pytest 覆盖。当前版本以本地旁路副播原型为主，真实 OBS WebSocket、RAG 和 Langfuse 属于后续扩展方向。</p>
             </div>
           </div>
-          <details class="qa-panel">
-            <summary>面试可能追问</summary>
-            <ol>
-              <li>为什么风控放最前？避免高风险输入进入 LLM 或工具节点。</li>
-              <li>真实 OBS 接入了吗？当前以 Mock OBS 为主，真实 OBS WebSocket 是后续扩展边界。</li>
-              <li>如何避免 LLM 胡乱调用工具？规则优先路由，工具节点受 intent、角色和风控标志控制。</li>
-              <li>如何扩展新意图？增加意图常量、路由规则、节点处理函数和测试。</li>
-            </ol>
-          </details>
         </article>
 
         <article id="project-deepflow" class="detail-section">
@@ -469,22 +443,9 @@
             </div>
             <div class="detail-block">
               <h4>可量化成果</h4>
-              <p>项目文档记录后端核心模块覆盖数据集、清洗、EDA、增强、训练、模型、实验、推理、认证、项目和 Agent；文档记录约 75 个注册端点并有多类 API integration tests。正式展示前建议重新运行接口统计和测试确认。</p>
-            </div>
-            <div class="detail-block">
-              <h4>一分钟面试讲述</h4>
-              <p>DeepFlow 是一个 AI 工程平台项目，目标是把从数据到模型再到 Agent 的链路做成可管理的 Web 系统。用户上传数据、做清洗和 EDA 后发起训练，训练通过 PyTorch worker 子进程执行并产出 checkpoint。训练完成后，推理引擎加载 checkpoint 做在线推理、批量推理、评估和 ONNX 导出，再进一步把推理能力封装成 Agent 工具。</p>
+              <p>项目文档记录后端核心模块覆盖数据集、清洗、EDA、增强、训练、模型、实验、推理、认证、项目和 Agent；文档记录约 75 个注册端点并有多类 API integration tests。页面仅展示来自项目文档和本地运行截图的内容。</p>
             </div>
           </div>
-          <details class="qa-panel">
-            <summary>面试可能追问</summary>
-            <ol>
-              <li>DeepFlow 和普通训练脚本有什么区别？它把训练、推理、数据管理和 Agent 工具化做成平台。</li>
-              <li>训练为什么用子进程？避免阻塞 Web 服务，便于状态管理和任务隔离。</li>
-              <li>前后端联调是否完全完成？文档标注部分页面仍有 mock 与真实 API 切换待完成，需要诚实说明。</li>
-              <li>最大风险是什么？平台体量大，部分集成未收口，作品集应讲清自己负责和理解的核心链路。</li>
-            </ol>
-          </details>
         </article>
 
         <article id="project-potholes" class="detail-section">
@@ -548,26 +509,13 @@
             </div>
             <div class="detail-block">
               <h4>难点与解决方案</h4>
-              <p>训练产物不能直接让非技术用户体验，因此接入 FastAPI 和前端页面；模型输出框坐标不直观，因此后端用 OpenCV 画框并返回 Base64 图片；训练和部署路径依赖强，因此在项目报告中明确限制，后续建议改为相对路径和自动化权重管理。</p>
+              <p>训练产物不能直接让非技术用户体验，因此接入 FastAPI 和前端页面；模型输出框坐标不直观，因此后端用 OpenCV 画框并返回 Base64 图片；训练和部署路径依赖较强，当前通过项目报告明确运行边界。</p>
             </div>
             <div class="detail-block">
               <h4>可量化成果</h4>
-              <p>已完成训练脚本、推理接口和前端展示的端到端 Demo，支持单类别 pothole 目标检测。README/报告中出现 mAP50、模型大小和速度等展示性描述，但仓库未同步完整训练日志、评估曲线或压测报告，因此这里不作为已验证指标展示。</p>
-            </div>
-            <div class="detail-block">
-              <h4>一分钟面试讲述</h4>
-              <p>这个项目是道路坑洼检测系统，核心算法采用 YOLOv8 做单类别目标检测。训练阶段我使用 YOLOv8n 预训练权重进行迁移学习，数据集采用标准 YOLO 格式，训练后得到 <code>best.pt</code>。部署阶段把模型接入 FastAPI，接口接收上传图片，用 OpenCV 解码后调用模型推理，再把检测框和置信度画回原图，最后以 Base64 图片和检测数量返回给前端。</p>
+              <p>已完成训练脚本、推理接口和前端展示的端到端 Demo，支持单类别 pothole 目标检测。成果展示以功能闭环为主，未纳入缺少完整训练日志、评估曲线或压测报告支撑的指标。</p>
             </div>
           </div>
-          <details class="qa-panel">
-            <summary>面试可能追问</summary>
-            <ol>
-              <li>为什么选择 YOLOv8n？单类别检测更看重轻量、速度和部署友好，适合快速验证。</li>
-              <li>推理接口怎么处理图片？UploadFile 读取字节，NumPy/OpenCV 解码，模型推理，OpenCV 画框，Base64 返回。</li>
-              <li>怎么证明模型效果？当前仓库缺少完整日志，不能硬说指标，应展示推理 Demo 并补训练日志。</li>
-              <li>如何支持视频流检测？增加帧读取、批处理/异步队列和结果流式返回。</li>
-            </ol>
-          </details>
         </article>
 
         <article id="project-aienglish" class="detail-section">
@@ -642,22 +590,9 @@
             </div>
             <div class="detail-block">
               <h4>可量化成果</h4>
-              <p>已完成 PostgreSQL、FastAPI backend、Nginx 的 Docker Compose 三服务架构；已完成生成参数、双模型校验、入库、审核和用户查询端到端流程；已完成管理员助手多轮会话和 skill 调用逻辑；具备 pytest API 测试。当前没有压测或真实题目准确率报告，因此不写具体准确率。</p>
-            </div>
-            <div class="detail-block">
-              <h4>一分钟面试讲述</h4>
-              <p>这个项目是 AI 英语题目生成与审核系统。我没有把它做成简单的聊天生题，而是设计成受控生成流水线。管理员输入考试类型、题型、难度和语法点后，Generator 先生成题目，Solver 再独立解题，只有两边答案一致时才写入 PostgreSQL。写入后题目仍然是 pending，需要管理员审核通过后，普通用户才能在历史题库里看到。</p>
+              <p>已完成 PostgreSQL、FastAPI backend、Nginx 的 Docker Compose 三服务架构；已完成生成参数、双模型校验、入库、审核和用户查询端到端流程；已完成管理员助手多轮会话和 skill 调用逻辑；具备 pytest API 测试。成果展示以端到端流程和测试覆盖为主，不展示缺少评估材料支撑的准确率或压测指标。</p>
             </div>
           </div>
-          <details class="qa-panel">
-            <summary>面试可能追问</summary>
-            <ol>
-              <li>为什么要两条链路？降低明显错题入库概率，比单次生成更可靠。</li>
-              <li>答案一致就一定正确吗？不一定，所以还保留人工审核。</li>
-              <li>Admin 和 User 有什么区别？Admin 可生成、审核、使用助手，User 只能看 approved 题目。</li>
-              <li>如果模型接口不可用怎么办？生成和助手能力会失败并返回清晰错误，题库查询和审核已有数据仍可用。</li>
-            </ol>
-          </details>
         </article>
       </div>
     </section>
@@ -690,8 +625,8 @@
             <p>DeepFlow 和 Potholes 项目体现 PyTorch/YOLOv8 训练产物进入推理服务和 Web 展示的实践。</p>
           </article>
           <article>
-            <h3>真实边界表达</h3>
-            <p>对 Mock 能力、未重新验证指标、未接入能力和后续改进项做清楚说明，适合应届生面试沟通。</p>
+            <h3>项目范围清晰</h3>
+            <p>对 Mock 能力、已完成范围、未展示指标和后续扩展方向做清楚说明，避免夸大项目能力。</p>
           </article>
         </div>
       </div>
