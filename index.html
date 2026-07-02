@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡宇 | AI 应用开发作品集</title>
+  <meta
+    name="description"
+    content="蔡宇的 AI 应用开发作品集，展示 RAG、Agent、LangGraph、FastAPI、PyTorch、AI 后端工程化和计算机视觉应用项目。"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">CY</span>
+        <span>
+          <strong>蔡宇</strong>
+          <small>AI 应用开发作品集</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" data-nav-links>
+        <a href="#home">首页</a>
+        <a href="#skills">技术栈</a>
+        <a href="#projects">代表项目</a>
+        <a href="#highlights">项目亮点</a>
+        <a href="#contact">联系方式</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">应届生求职作品集 / AI Application Portfolio</p>
+          <h1>蔡宇</h1>
+          <p class="role">AI 应用开发工程师</p>
+          <p class="hero-summary">
+            聚焦 AI 应用落地，具备 RAG、Agent 工作流、后端接口封装、模型推理与工程化整理经验。
+          </p>
+          <div class="keyword-row" aria-label="关键词">
+            <span>RAG</span>
+            <span>Agent</span>
+            <span>LangGraph</span>
+            <span>FastAPI</span>
+            <span>PyTorch</span>
+            <span>AI 后端工程化</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">查看代表项目</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="作品集定位">
+          <div class="metric">
+            <strong>5</strong>
+            <span>个入选项目</span>
+          </div>
+          <div class="metric">
+            <strong>4</strong>
+            <span>条主线能力</span>
+          </div>
+          <div class="metric">
+            <strong>端到端</strong>
+            <span>Demo 与工程闭环</span>
+          </div>
+          <div class="hero-note">
+            <strong>求职方向</strong>
+            <p>AI 应用开发 / Agent 开发 / RAG 知识库 / AI 后端工程化 / 计算机视觉应用开发</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Technical Stack</p>
+          <h2>技术栈</h2>
+          <p>根据现有作品集文档整理，只保留项目中明确体现或文档中已有记录的技术点。</p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-block">
+            <h3>AI 应用开发</h3>
+            <p>RAG、Prompt Engineering、Function Calling、LangGraph、LangChain/LangGraph 生态、LlamaIndex 相关学习项目</p>
+          </article>
+          <article class="skill-block">
+            <h3>后端工程</h3>
+            <p>Python、FastAPI、RESTful API、APIRouter、SQLAlchemy、Alembic、JWT/RBAC</p>
+          </article>
+          <article class="skill-block">
+            <h3>数据与检索</h3>
+            <p>PostgreSQL、pgvector、SQLite、向量检索、结构化事实表、来源引用、知识库更新闭环</p>
+          </article>
+          <article class="skill-block">
+            <h3>模型与视觉</h3>
+            <p>PyTorch、torchvision、YOLOv8、OpenCV、ONNX export、图像检测/分类应用</p>
+          </article>
+          <article class="skill-block">
+            <h3>工程化</h3>
+            <p>Docker、Docker Compose、Nginx、日志、异常处理、接口封装、基础测试、CI 配置</p>
+          </article>
+          <article class="skill-block">
+            <h3>工具与观测</h3>
+            <p>Langfuse、pytest、Vitest、Git、GitHub、OpenAPI、WebSocket、SSE</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-muted">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Projects</p>
+          <h2>代表项目</h2>
+          <p>项目排序按求职匹配度和可讲述性整理，主讲建议从 RAG 项目开始。</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="card-top">
+              <span class="project-rank">01</span>
+              <span class="project-type">RAG / AI 后端</span>
+            </div>
+            <h3>LoreGuard-RAG</h3>
+            <p>面向 IP 内容团队的设定一致性审核与知识库问答系统，围绕 RAG、LangGraph、pgvector 和轻量 Lore Graph 构建审核闭环。</p>
+            <div class="tag-row">
+              <span>FastAPI</span><span>LangGraph</span><span>pgvector</span><span>PostgreSQL</span><span>Langfuse</span>
+            </div>
+            <ul>
+              <li>多 IP 知识库隔离和来源可追溯 QA。</li>
+              <li>LangGraph 拆分剧情解析、检索、维度检查和报告生成。</li>
+              <li>轻量 Lore Graph 增强结构化冲突发现。</li>
+            </ul>
+            <a class="text-link" href="#project-loreguard">查看详情</a>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-rank">02</span>
+              <span class="project-type">Agent / 实时事件</span>
+            </div>
+            <h3>Vtuber</h3>
+            <p>基于 LangGraph 的 B 站 VTuber 实时互动与控场 Agent Demo，把弹幕输入、风控、意图路由和工具调用串成旁路副播原型。</p>
+            <div class="tag-row">
+              <span>FastAPI</span><span>LangGraph</span><span>SQLite</span><span>OBS Mock</span><span>TTS</span>
+            </div>
+            <ul>
+              <li>风控节点前置，降低越权工具调用风险。</li>
+              <li>规则优先意图路由，支持聊天、点歌、队列和 OBS Mock。</li>
+              <li>Mock 与真实能力边界清楚，方便稳定演示。</li>
+            </ul>
+            <a class="text-link" href="#project-vtuber">查看详情</a>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-rank">03</span>
+              <span class="project-type">AI 工程平台</span>
+            </div>
+            <h3>DeepFlow</h3>
+            <p>端到端深度学习平台，覆盖数据管理、清洗、EDA、训练、推理服务和 Agent 工具化流程。</p>
+            <div class="tag-row">
+              <span>FastAPI</span><span>React</span><span>PyTorch</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+            <ul>
+              <li>训练 worker 与 FastAPI 主进程隔离。</li>
+              <li>推理服务支持在线、批量、评估和 ONNX 导出。</li>
+              <li>把模型推理封装为 Agent 可调用工具。</li>
+            </ul>
+            <a class="text-link" href="#project-deepflow">查看详情</a>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-rank">04</span>
+              <span class="project-type">CV 应用</span>
+            </div>
+            <h3>Potholes-Detection-YOLOv8</h3>
+            <p>道路坑洼目标检测应用，用 YOLOv8 完成单类别检测训练，并通过 FastAPI + OpenCV 封装为 Web 图片检测服务。</p>
+            <div class="tag-row">
+              <span>YOLOv8</span><span>FastAPI</span><span>OpenCV</span><span>Docker</span><span>JavaScript</span>
+            </div>
+            <ul>
+              <li>完成训练脚本、推理接口和前端展示闭环。</li>
+              <li>后端绘制检测框并返回 Base64 图片。</li>
+              <li>明确记录权重、路径和指标证据边界。</li>
+            </ul>
+            <a class="text-link" href="#project-potholes">查看详情</a>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-rank">05</span>
+              <span class="project-type">AI 后端业务</span>
+            </div>
+            <h3>AiEnglishTest</h3>
+            <p>AI 英语题目生成、校验、审核和查询系统，用 Generator/Solver 双链路和人工审核控制生成质量。</p>
+            <div class="tag-row">
+              <span>FastAPI</span><span>PostgreSQL</span><span>JWT/RBAC</span><span>Nginx</span><span>Docker Compose</span>
+            </div>
+            <ul>
+              <li>生成、求解校验、入库、审核和查询流程完整。</li>
+              <li>Admin/User 权限隔离，普通用户只看 approved 题目。</li>
+              <li>管理员助手使用白名单 skill 调用。</li>
+            </ul>
+            <a class="text-link" href="#project-aienglish">查看详情</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Project Details</p>
+          <h2>项目详情</h2>
+          <p>每个项目按“定位、背景、流程、职责、难点、成果和面试追问”整理，便于 HR 快速浏览，也便于技术面试展开。</p>
+        </div>
+
+        <article id="project-loreguard" class="detail-section">
+          <div class="detail-header">
+            <div>
+              <span class="project-type">RAG 知识库 / LangGraph 审核工作流 / AI 后端</span>
+              <h3>LoreGuard-RAG</h3>
+            </div>
+            <a class="button small" href="#projects">返回项目列表</a>
+          </div>
+          <figure class="project-shot">
+            <img src="assets/images/01_LoreGuard-RAG_workbench.png" alt="LoreGuard-RAG 审核工作台截图" loading="lazy" />
+            <figcaption>Docker Compose 启动 postgres + app 后截取的审核工作台页面。</figcaption>
+          </figure>
+          <div class="detail-grid">
+            <div class="detail-block wide">
+              <h4>项目定位</h4>
+              <p>面向二次元/网文 IP 内容团队的设定一致性审核与知识库问答系统。它不是自动写剧情工具，而是检查剧情草稿、台词和章节大纲是否违反既有设定，并基于同一知识库提供带来源引用的问答。</p>
+            </div>
+            <div class="detail-block">
+              <h4>项目背景</h4>
+              <p>长篇 IP 内容存在大量角色、组织、道具、能力、时间线和关系设定。人工审核容易遗漏角色状态、组织关系和能力限制等冲突，因此需要把设定文档沉淀为可检索知识库。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术栈</h4>
+              <p>Python、FastAPI、LangGraph、PostgreSQL、pgvector、SQLAlchemy、Alembic、OpenAI-compatible LLM/Embedding、Langfuse、pytest、原生 HTML/CSS/JS。</p>
+            </div>
+            <div class="detail-block wide">
+              <h4>核心功能</h4>
+              <ul class="check-list">
+                <li>多 IP 知识库隔离，按 <code>ip_slug</code> 管理不同作品设定。</li>
+                <li>支持 <code>.md/.txt</code> 上传、切分、embedding 入库和 pgvector 检索。</li>
+                <li>审核工作台输出风险等级、维度检查、引用证据、评分、修改建议和 Markdown 报告。</li>
+                <li>QA 问答绑定来源信息，支持多轮 RAG 问答。</li>
+                <li>轻量 Lore Graph 维护实体/关系，辅助结构化设定冲突发现。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="flow-panel">
+            <h4>系统流程</h4>
+            <div class="flow-track">
+              <span>上传设定文档</span><span>文档切分</span><span>Embedding</span><span>pgvector 入库</span><span>LangGraph 审核</span><span>证据检索</span><span>输出报告</span>
+            </div>
+            <div class="flow-track secondary">
+              <span>剧情输入</span><span>实体抽取</span><span>RAG 检索</span><span>Lore Graph 检索</span><span>维度检查</span><span>风险汇总</span>
+            </div>
+          </div>
+
+          <div class="detail-grid">
+            <div class="detail-block">
+              <h4>项目架构</h4>
+              <p>输入层负责知识库文档、剧情草稿和 QA 问题；API 层拆分知识库、审核、QA 和评估接口；AI 层使用 LangGraph 编排审核与问答；检索层使用自定义 PgvectorStore；结构化事实层通过 PostgreSQL 实体/关系表增强 RAG；展示层是 FastAPI 原生工作台。</p>
+            </div>
+            <div class="detail-block">
+              <h4>我的职责</h4>
+              <p>参与设计 FastAPI 工作台和核心 API，整理 LangGraph 审核/QA 流程，将 RAG 检索、知识库写入更新删除、结构化事实层和结果持久化串成可运行闭环，并维护 pytest 回归测试和运行文档。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术亮点</h4>
+              <ul class="check-list">
+                <li>RAG 主链路与轻量 Lore Graph 并存，结构化事实只做增强。</li>
+                <li>LangGraph 节点化拆分解析、检索、检查和报告。</li>
+                <li>知识库更新时同步处理向量和事实关系，减少旧证据残留。</li>
+                <li>审核/QA 结果绑定来源，降低无证据生成风险。</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>难点与解决方案</h4>
+              <p>纯向量检索不稳定发现“死亡后出场”“组织关系变化”等结构化冲突，因此在 pgvector 主链路外增加轻量 Lore Graph；知识库编辑和删除可能留下旧 chunk 或旧事实，因此按 chunk/document 关系清理旧向量与旧 relation；QA 问答通过来源字段绑定证据。</p>
+            </div>
+            <div class="detail-block">
+              <h4>可量化成果</h4>
+              <p>已完成知识库上传、检索、审核/问答和结果输出的端到端 Demo；支持本地 FastAPI 工作台、PostgreSQL/pgvector 检索链路、接口化调用和 Docker Compose 启动；具备回归测试覆盖。未写入未经重新验证的通过率或性能数字。</p>
+            </div>
+            <div class="detail-block">
+              <h4>一分钟面试讲述</h4>
+              <p>这是我最适合主讲的 RAG 项目。系统先把设定文档上传、切分、embedding 后写入 PostgreSQL/pgvector，再通过 LangGraph 编排剧情审核：解析剧情和实体、按审核维度检索相关设定、输出风险等级、引用证据和修改建议。为了弥补纯向量检索对结构化冲突不稳定的问题，我加入了轻量 Lore Graph，把明确事实写入实体关系表，用来辅助发现死亡后出场、组织关系冲突等问题。</p>
+            </div>
+          </div>
+          <details class="qa-panel">
+            <summary>面试可能追问</summary>
+            <ol>
+              <li>为什么不用 Neo4j？当前阶段只需要轻量事实增强，PostgreSQL 表足够，重点是增强 RAG 而不是引入额外中间件。</li>
+              <li>pgvector 如何按 IP 隔离？检索和知识库管理围绕 <code>ip_slug</code> 做过滤，避免不同作品设定混用。</li>
+              <li>如何处理 LLM 幻觉？答案绑定来源，审核报告展示证据，无证据场景提示人工复核。</li>
+              <li>为什么用 LangGraph？审核流程天然多节点、多状态，拆开后更方便测试和扩展。</li>
+            </ol>
+          </details>
+        </article>
+
+        <article id="project-vtuber" class="detail-section">
+          <div class="detail-header">
+            <div>
+              <span class="project-type">Agent 工作流 / 实时事件处理 / 工具调用</span>
+              <h3>Vtuber</h3>
+            </div>
+            <a class="button small" href="#projects">返回项目列表</a>
+          </div>
+          <figure class="project-shot">
+            <img src="assets/images/02_Vtuber_demo.png" alt="Vtuber LangGraph Agent Demo 截图" loading="lazy" />
+            <figcaption>使用已有 vtuber-agent 本地镜像启动后截取的 Demo 页面。</figcaption>
+          </figure>
+          <div class="detail-grid">
+            <div class="detail-block wide">
+              <h4>项目定位</h4>
+              <p>基于 LangGraph 的 B 站 VTuber 实时互动与控场 Agent Demo。它把弹幕输入、风控、意图识别、点歌、OBS Mock、LLM 回复、流式输出和 TTS 串成直播间旁路副播原型。</p>
+            </div>
+            <div class="detail-block">
+              <h4>项目背景</h4>
+              <p>直播间弹幕实时性强、输入噪声多、风险内容多，真实主播不希望 Agent 自动执行高权限动作。因此项目定位为只读监听弹幕、本地生成建议和 Mock 操作的旁路系统。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术栈</h4>
+              <p>Python、FastAPI、LangGraph、SQLite、OpenAI-compatible LLM 封装、Bilibili danmaku provider、OBS Mock、Mock/Edge TTS、pytest、原生前端。</p>
+            </div>
+            <div class="detail-block wide">
+              <h4>核心功能</h4>
+              <ul class="check-list">
+                <li><code>/api/danmaku/mock</code> 接收 Mock 弹幕并驱动 LangGraph。</li>
+                <li>风控前置，识别敏感词、Prompt Injection 和越权工具指令。</li>
+                <li>规则优先意图识别，支持聊天、点歌、队列、OBS 控制、礼物感谢和忽略。</li>
+                <li>点歌队列、用户信息、事件日志和 OBS 操作日志写入 SQLite。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="flow-panel">
+            <h4>系统流程</h4>
+            <div class="flow-track">
+              <span>弹幕输入</span><span>事件标准化</span><span>风控节点</span><span>意图路由</span><span>工具/LLM/TTS</span><span>SQLite 记录</span><span>Demo 输出</span>
+            </div>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-block">
+              <h4>项目架构</h4>
+              <p>输入层包含 Mock API 和 B 站弹幕只读监听脚本；工作流层包含 AgentState、风控节点、意图路由和业务节点；工具层封装点歌、OBS、TTS、LLM；存储层使用 SQLite；展示层提供 FastAPI Demo 页面。</p>
+            </div>
+            <div class="detail-block">
+              <h4>我的职责</h4>
+              <p>设计并整理直播间 Agent 节点化工作流，将风控固定在意图路由前，封装点歌、OBS Mock、TTS 和 LLM 服务，使用 SQLite 保存队列与日志，并编写接口、Demo 页面和 pytest。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术亮点</h4>
+              <ul class="check-list">
+                <li>风控先于任何工具调用，降低越权和注入风险。</li>
+                <li>规则优先路由，避免所有输入都依赖 LLM。</li>
+                <li>OBS/TTS Mock 与真实扩展边界清楚，面试演示更稳定。</li>
+                <li>工具节点受 intent、角色和风险标志控制。</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>难点与解决方案</h4>
+              <p>弹幕输入不可控，因此先写入风险等级和工具调用开关；真实 B 站、OBS、TTS 依赖外部环境，因此保留真实 provider 或脚本入口，同时提供 Mock API；不同意图通过 LangGraph 状态和节点分层处理，减少互相干扰。</p>
+            </div>
+            <div class="detail-block">
+              <h4>可量化成果</h4>
+              <p>已完成 Mock 弹幕到 LangGraph、工具/回复和 API 输出的本地端到端 Demo；支持健康检查、配置摘要、Mock 弹幕、点歌和 OBS Mock API；支持 SQLite 本地持久化和多模块 pytest 覆盖。文档明确真实 OBS WebSocket、RAG、Langfuse 不作为当前已接入能力。</p>
+            </div>
+            <div class="detail-block">
+              <h4>一分钟面试讲述</h4>
+              <p>这个项目是一个直播间互动 Agent Demo。我把弹幕处理抽象为 LangGraph 工作流：输入标准化后先过风控节点，判断敏感内容、注入风险和越权工具指令；低风险输入进入意图路由，识别聊天、点歌、查询队列或 OBS 控制；之后由对应节点调用点歌、OBS Mock、LLM 回复和 TTS。为了稳定演示，本地可以直接用 Mock API 和 Demo 页面跑完整流程。</p>
+            </div>
+          </div>
+          <details class="qa-panel">
+            <summary>面试可能追问</summary>
+            <ol>
+              <li>为什么风控放最前？避免高风险输入进入 LLM 或工具节点。</li>
+              <li>真实 OBS 接入了吗？当前以 Mock OBS 为主，真实 OBS WebSocket 是后续扩展边界。</li>
+              <li>如何避免 LLM 胡乱调用工具？规则优先路由，工具节点受 intent、角色和风控标志控制。</li>
+              <li>如何扩展新意图？增加意图常量、路由规则、节点处理函数和测试。</li>
+            </ol>
+          </details>
+        </article>
+
+        <article id="project-deepflow" class="detail-section">
+          <div class="detail-header">
+            <div>
+              <span class="project-type">AI 后端工程化 / 训练推理平台 / Agent 工具化</span>
+              <h3>DeepFlow</h3>
+            </div>
+            <a class="button small" href="#projects">返回项目列表</a>
+          </div>
+          <div class="shot-grid">
+            <figure class="project-shot">
+              <img src="assets/images/03_DeepFlow_dashboard.png" alt="DeepFlow 工作台截图" loading="lazy" />
+              <figcaption>工作台页面。</figcaption>
+            </figure>
+            <figure class="project-shot">
+              <img src="assets/images/03_DeepFlow_project.png" alt="DeepFlow 数据集管理页面截图" loading="lazy" />
+              <figcaption>Demo Project 数据集管理页面。</figcaption>
+            </figure>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-block wide">
+              <h4>项目定位</h4>
+              <p>面向业务开发者的端到端深度学习平台，目标是把数据上传、清洗、EDA、模型训练、推理服务和 Agent 构建连接成一套 AI 应用工程化流程。</p>
+            </div>
+            <div class="detail-block">
+              <h4>项目背景</h4>
+              <p>很多 AI 原型停留在 Notebook 或单脚本阶段，业务人员难以把训练好的模型接入真实应用。DeepFlow 尝试把 AI 项目生命周期平台化。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术栈</h4>
+              <p>FastAPI、SQLAlchemy 2.0、Alembic、React、TypeScript、Vite、Ant Design、Zustand、ECharts、PyTorch、torchvision、ONNX export、PostgreSQL、Docker Compose、pytest、Vitest。</p>
+            </div>
+            <div class="detail-block wide">
+              <h4>核心功能</h4>
+              <ul class="check-list">
+                <li>项目、用户、认证和权限基础能力。</li>
+                <li>数据集上传、预览、CRUD、数据清洗、EDA 和 CV 数据增强。</li>
+                <li>PyTorch 训练任务、状态机、checkpoint、early stopping 和 WebSocket 监控。</li>
+                <li>推理引擎支持在线推理、批量推理、评估和 ONNX 导出。</li>
+                <li>Agent 管理支持工具绑定、SSE 对话、Prompt 模板和模型推理工具调用。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="flow-panel">
+            <h4>系统流程</h4>
+            <div class="flow-track">
+              <span>创建项目</span><span>上传数据集</span><span>清洗/EDA/增强</span><span>训练任务</span><span>Checkpoint</span><span>推理服务</span><span>Agent 工具绑定</span>
+            </div>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-block">
+              <h4>项目架构</h4>
+              <p>React 前端覆盖登录、项目、数据、训练、推理和 Agent 管理；FastAPI 按 auth、projects、datasets、cleaning、eda、training、inference、models、agents 拆分；引擎层包含训练 worker、推理 engine、Agent chat engine 和 tool wrapper；数据层使用 PostgreSQL 和文件系统。</p>
+            </div>
+            <div class="detail-block">
+              <h4>我的职责</h4>
+              <p>参与后端 API 分层和模块边界设计，整理训练任务、推理任务和 Agent 工具绑定核心链路，关注训练 worker 与 FastAPI 主进程隔离、状态文件、checkpoint 管理、测试、Docker 和配置管理。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术亮点</h4>
+              <ul class="check-list">
+                <li>覆盖数据、训练、推理和 Agent 构建的平台型闭环。</li>
+                <li>训练 worker 作为子进程运行，降低对 Web 服务的阻塞。</li>
+                <li>推理服务化，训练产物可进入在线/批量推理链路。</li>
+                <li>模型推理包装为 Agent 可调用工具。</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>难点与解决方案</h4>
+              <p>训练任务耗时长，不能阻塞 API，因此通过子进程 worker 执行；训练 checkpoint、模型架构和输入格式需要与推理一致，因此推理引擎复用训练构建逻辑；模块多容易耦合，因此用 OpenAPI、模块化 router 和 API wrapper 约束边界。</p>
+            </div>
+            <div class="detail-block">
+              <h4>可量化成果</h4>
+              <p>项目文档记录后端核心模块覆盖数据集、清洗、EDA、增强、训练、模型、实验、推理、认证、项目和 Agent；文档记录约 75 个注册端点并有多类 API integration tests。正式展示前建议重新运行接口统计和测试确认。</p>
+            </div>
+            <div class="detail-block">
+              <h4>一分钟面试讲述</h4>
+              <p>DeepFlow 是一个 AI 工程平台项目，目标是把从数据到模型再到 Agent 的链路做成可管理的 Web 系统。用户上传数据、做清洗和 EDA 后发起训练，训练通过 PyTorch worker 子进程执行并产出 checkpoint。训练完成后，推理引擎加载 checkpoint 做在线推理、批量推理、评估和 ONNX 导出，再进一步把推理能力封装成 Agent 工具。</p>
+            </div>
+          </div>
+          <details class="qa-panel">
+            <summary>面试可能追问</summary>
+            <ol>
+              <li>DeepFlow 和普通训练脚本有什么区别？它把训练、推理、数据管理和 Agent 工具化做成平台。</li>
+              <li>训练为什么用子进程？避免阻塞 Web 服务，便于状态管理和任务隔离。</li>
+              <li>前后端联调是否完全完成？文档标注部分页面仍有 mock 与真实 API 切换待完成，需要诚实说明。</li>
+              <li>最大风险是什么？平台体量大，部分集成未收口，作品集应讲清自己负责和理解的核心链路。</li>
+            </ol>
+          </details>
+        </article>
+
+        <article id="project-potholes" class="detail-section">
+          <div class="detail-header">
+            <div>
+              <span class="project-type">计算机视觉应用 / 模型训练到部署闭环</span>
+              <h3>Potholes-Detection-YOLOv8</h3>
+            </div>
+            <a class="button small" href="#projects">返回项目列表</a>
+          </div>
+          <figure class="project-shot">
+            <img src="assets/images/04_Potholes_home.png" alt="Potholes-Detection-YOLOv8 系统首页截图" loading="lazy" />
+            <figcaption>本机 Python 环境启动 FastAPI 后截取的系统首页。</figcaption>
+          </figure>
+          <div class="detail-grid">
+            <div class="detail-block wide">
+              <h4>项目定位</h4>
+              <p>面向智慧城市道路巡检的目标检测应用。项目使用 YOLOv8 识别道路坑洼，并通过 FastAPI + OpenCV 将模型封装为 Web 图片检测服务。</p>
+            </div>
+            <div class="detail-block">
+              <h4>项目背景</h4>
+              <p>传统道路巡检依赖人工，效率低、覆盖有限、响应滞后。该项目用目标检测模型自动识别图片中的坑洼位置，再通过 Web 页面展示检测框、数量和风险等级。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术栈</h4>
+              <p>Python、Ultralytics YOLOv8、FastAPI、Uvicorn、OpenCV、NumPy、HTML/CSS/JavaScript、Docker。</p>
+            </div>
+            <div class="detail-block wide">
+              <h4>核心功能</h4>
+              <ul class="check-list">
+                <li>使用 YOLOv8n 预训练权重进行单类别 <code>pothole</code> 目标检测训练。</li>
+                <li>FastAPI 服务启动时加载 <code>best.pt</code>。</li>
+                <li><code>/api/detect_image</code> 接收上传图片，OpenCV 解码、画框并编码为 Base64。</li>
+                <li>前端展示检测结果、坑洼数量、处理耗时、风险等级和历史记录。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="flow-panel">
+            <h4>系统流程</h4>
+            <div class="flow-track">
+              <span>YOLO 数据集</span><span>train.py</span><span>best.pt</span><span>FastAPI 加载</span><span>图片上传</span><span>YOLO 推理</span><span>画框展示</span>
+            </div>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-block">
+              <h4>项目架构</h4>
+              <p>数据层使用 YOLO 格式训练集；训练层通过 <code>train.py</code> 调用 YOLOv8；推理层在 FastAPI 生命周期加载权重；图像处理层用 OpenCV 解码、画框、编码；展示层使用原生前端；部署层提供 Dockerfile。</p>
+            </div>
+            <div class="detail-block">
+              <h4>我的职责</h4>
+              <p>组织 YOLO 格式数据集和 <code>data.yaml</code>，使用 YOLOv8n 完成单类别训练，将 <code>best.pt</code> 接入 FastAPI 推理服务，实现上传、解码、推理、画框、Base64 返回和前端展示逻辑。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术亮点</h4>
+              <ul class="check-list">
+                <li>不是只训练模型，而是把权重接入 Web 推理服务。</li>
+                <li>YOLOv8n 适合单类别检测和演示部署。</li>
+                <li>检测能力通过 FastAPI 暴露，便于前端或外部系统调用。</li>
+                <li>返回带框图片和统计信息，展示更直观。</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>难点与解决方案</h4>
+              <p>训练产物不能直接让非技术用户体验，因此接入 FastAPI 和前端页面；模型输出框坐标不直观，因此后端用 OpenCV 画框并返回 Base64 图片；训练和部署路径依赖强，因此在项目报告中明确限制，后续建议改为相对路径和自动化权重管理。</p>
+            </div>
+            <div class="detail-block">
+              <h4>可量化成果</h4>
+              <p>已完成训练脚本、推理接口和前端展示的端到端 Demo，支持单类别 pothole 目标检测。README/报告中出现 mAP50、模型大小和速度等展示性描述，但仓库未同步完整训练日志、评估曲线或压测报告，因此这里不作为已验证指标展示。</p>
+            </div>
+            <div class="detail-block">
+              <h4>一分钟面试讲述</h4>
+              <p>这个项目是道路坑洼检测系统，核心算法采用 YOLOv8 做单类别目标检测。训练阶段我使用 YOLOv8n 预训练权重进行迁移学习，数据集采用标准 YOLO 格式，训练后得到 <code>best.pt</code>。部署阶段把模型接入 FastAPI，接口接收上传图片，用 OpenCV 解码后调用模型推理，再把检测框和置信度画回原图，最后以 Base64 图片和检测数量返回给前端。</p>
+            </div>
+          </div>
+          <details class="qa-panel">
+            <summary>面试可能追问</summary>
+            <ol>
+              <li>为什么选择 YOLOv8n？单类别检测更看重轻量、速度和部署友好，适合快速验证。</li>
+              <li>推理接口怎么处理图片？UploadFile 读取字节，NumPy/OpenCV 解码，模型推理，OpenCV 画框，Base64 返回。</li>
+              <li>怎么证明模型效果？当前仓库缺少完整日志，不能硬说指标，应展示推理 Demo 并补训练日志。</li>
+              <li>如何支持视频流检测？增加帧读取、批处理/异步队列和结果流式返回。</li>
+            </ol>
+          </details>
+        </article>
+
+        <article id="project-aienglish" class="detail-section">
+          <div class="detail-header">
+            <div>
+              <span class="project-type">AI 后端业务系统 / 受控生成与审核流</span>
+              <h3>AiEnglishTest</h3>
+            </div>
+            <a class="button small" href="#projects">返回项目列表</a>
+          </div>
+          <div class="shot-grid">
+            <figure class="project-shot">
+              <img src="assets/images/05_AiEnglishTest_login.png" alt="AiEnglishTest 登录页截图" loading="lazy" />
+              <figcaption>登录页。</figcaption>
+            </figure>
+            <figure class="project-shot">
+              <img src="assets/images/05_AiEnglishTest_dashboard.png" alt="AiEnglishTest 管理员工作台截图" loading="lazy" />
+              <figcaption>管理员工作台。</figcaption>
+            </figure>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-block wide">
+              <h4>项目定位</h4>
+              <p>AI 英语题目生成、校验、审核和查询系统。项目强调受控生成，不是让模型自由输出，而是通过 Generator 和 Solver 双链路校验，再进入人工审核流程。</p>
+            </div>
+            <div class="detail-block">
+              <h4>项目背景</h4>
+              <p>教育题库生成不能直接依赖模型一次性输出，因为题目可能答案错误、格式不稳定或难度不匹配。因此项目把 AI 生题设计成可审核流水线。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术栈</h4>
+              <p>FastAPI、Uvicorn、PostgreSQL、SQLAlchemy、JWT、RBAC、Nginx、HTTPS 自签证书、Docker Compose、OpenAI-compatible/VectorEngine 模型接口、pytest、原生前端。</p>
+            </div>
+            <div class="detail-block wide">
+              <h4>核心功能</h4>
+              <ul class="check-list">
+                <li>管理员按考试类型、题型、难度、语法点和题量生成英语题。</li>
+                <li>Generator 出题，Solver 独立解题，答案一致才写入数据库。</li>
+                <li>新题默认 <code>pending</code>，管理员审核后变为 <code>approved</code> 或 <code>rejected</code>。</li>
+                <li>普通用户只能查看 <code>approved</code> 历史题库。</li>
+                <li>管理员 AI 助手支持多轮记忆和白名单 skill 调用。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="flow-panel">
+            <h4>系统流程</h4>
+            <div class="flow-track">
+              <span>生成参数</span><span>Generator 出题</span><span>Solver 解题</span><span>答案校验</span><span>pending 入库</span><span>管理员审核</span><span>用户题库</span>
+            </div>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-block">
+              <h4>项目架构</h4>
+              <p>前端层包含登录页、管理员工作台和普通用户题库；Nginx 提供 HTTPS、静态托管和 API 反向代理；FastAPI 提供认证、生成、审核、查询和助手接口；AI 层封装 Generator/Solver；数据层持久化题目、用户、助手会话和消息。</p>
+            </div>
+            <div class="detail-block">
+              <h4>我的职责</h4>
+              <p>设计题目生成、独立求解、答案一致性校验和人工审核流程；实现登录、题目生成、题库查询、审核和助手对话接口；设计角色隔离；使用 SQLAlchemy 建模；编写 Docker Compose、Nginx 配置和 pytest。</p>
+            </div>
+            <div class="detail-block">
+              <h4>技术亮点</h4>
+              <ul class="check-list">
+                <li>双模型校验降低明显错题直接入库概率。</li>
+                <li>人工审核闭环让 AI 生成结果进入可审计流程。</li>
+                <li>Admin/User 接口能力、页面区域和题库可见范围隔离。</li>
+                <li>管理员助手只调用白名单技能，避免随意工具执行。</li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h4>难点与解决方案</h4>
+              <p>AI 生成题目可能答案错误，因此设计 Generator -> Solver -> 校验链路；答案一致也不代表题目质量一定合适，因此保留人工审核；同一题库有不同审核状态，因此按角色和 review_status 控制查询结果与操作权限。</p>
+            </div>
+            <div class="detail-block">
+              <h4>可量化成果</h4>
+              <p>已完成 PostgreSQL、FastAPI backend、Nginx 的 Docker Compose 三服务架构；已完成生成参数、双模型校验、入库、审核和用户查询端到端流程；已完成管理员助手多轮会话和 skill 调用逻辑；具备 pytest API 测试。当前没有压测或真实题目准确率报告，因此不写具体准确率。</p>
+            </div>
+            <div class="detail-block">
+              <h4>一分钟面试讲述</h4>
+              <p>这个项目是 AI 英语题目生成与审核系统。我没有把它做成简单的聊天生题，而是设计成受控生成流水线。管理员输入考试类型、题型、难度和语法点后，Generator 先生成题目，Solver 再独立解题，只有两边答案一致时才写入 PostgreSQL。写入后题目仍然是 pending，需要管理员审核通过后，普通用户才能在历史题库里看到。</p>
+            </div>
+          </div>
+          <details class="qa-panel">
+            <summary>面试可能追问</summary>
+            <ol>
+              <li>为什么要两条链路？降低明显错题入库概率，比单次生成更可靠。</li>
+              <li>答案一致就一定正确吗？不一定，所以还保留人工审核。</li>
+              <li>Admin 和 User 有什么区别？Admin 可生成、审核、使用助手，User 只能看 approved 题目。</li>
+              <li>如果模型接口不可用怎么办？生成和助手能力会失败并返回清晰错误，题库查询和审核已有数据仍可用。</li>
+            </ol>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" class="section section-muted">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Portfolio Highlights</p>
+          <h2>项目亮点总结</h2>
+        </div>
+        <div class="highlight-grid">
+          <article>
+            <h3>完整 AI 应用链路</h3>
+            <p>能把输入、处理、模型/检索/Agent、接口和前端输出串成可演示闭环，而不是只停留在单脚本或 Notebook。</p>
+          </article>
+          <article>
+            <h3>RAG 与事实库设计</h3>
+            <p>在 LoreGuard-RAG 中同时处理向量检索、来源引用、多 IP 隔离和轻量结构化事实层。</p>
+          </article>
+          <article>
+            <h3>Agent 工作流编排</h3>
+            <p>在 Vtuber 和 LoreGuard-RAG 中使用 LangGraph 拆分风控、意图路由、检索、审核和工具调用节点。</p>
+          </article>
+          <article>
+            <h3>FastAPI 后端工程意识</h3>
+            <p>多个项目都有 API 分层、数据库持久化、权限控制、异常处理、Docker 和测试覆盖意识。</p>
+          </article>
+          <article>
+            <h3>模型训练与推理部署</h3>
+            <p>DeepFlow 和 Potholes 项目体现 PyTorch/YOLOv8 训练产物进入推理服务和 Web 展示的实践。</p>
+          </article>
+          <article>
+            <h3>真实边界表达</h3>
+            <p>对 Mock 能力、未重新验证指标、未接入能力和后续改进项做清楚说明，适合应届生面试沟通。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="shell contact-box">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>联系方式</h2>
+        </div>
+        <div class="contact-list">
+          <p><strong>Email：</strong><span>840870028@qq.com</span></p>
+          <p><strong>GitHub：</strong><a href="https://github.com/cy840870028" target="_blank" rel="noopener noreferrer">https://github.com/cy840870028</a></p>
+          <p><strong>求职方向：</strong><span>AI 应用开发工程师</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <p>© 2026 蔡宇. AI 应用开发作品集.</p>
+      <a href="#home">返回顶部</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
